@@ -1,0 +1,13 @@
+{
+  "name": "openclaw-docs",
+  "description": "Complete OpenClaw documentation expert with cached docs, ready-to-use snippets, and troubleshooting guides",
+  "version": "1.0.0",
+  "permissions": {
+    "read": ["docs/**", "snippets/**", "scripts/**"],
+    "exec": ["scripts/*.sh"]
+  },
+  "requires": {
+    "bins": ["bash", "curl"],
+    "optional": ["grep", "ls"]
+  }
+}

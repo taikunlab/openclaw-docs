@@ -1,0 +1,14 @@
+{
+  "name": "openclaw-docs",
+  "version": "1.0.0",
+  "description": "Complete OpenClaw documentation expert with search, snippets, and troubleshooting guides",
+  "main": "SKILL.md",
+  "scripts": {
+    "search": "./scripts/search.sh",
+    "fetch": "./scripts/fetch-doc.sh",
+    "snippet": "./scripts/snippet.sh"
+  },
+  "keywords": ["openclaw", "documentation", "configuration", "troubleshooting"],
+  "author": "EVA-Exec-Assistant",
+  "license": "MIT"
+}
